@@ -1,0 +1,6 @@
+tensorflow>=2.15.0
+tensorflow-recommenders
+tensorflow-datasets
+scann
+pandas
+numpy
